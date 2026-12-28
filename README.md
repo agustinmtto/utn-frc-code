@@ -12,13 +12,11 @@
 
 ![Demostración animada ilustrativa de UTN FRC CODE](docs/demo.gif)
 
-*Demostración ilustrativa del flujo de trabajo.*
-
 </div>
 
 ## Sobre el proyecto
 
-Inspirado en la experiencia de trabajar con agentes de programación desde la terminal, como Claude Code, UTN FRC CODE es un proyecto intermedio de formación en CrewAI desarrollado por [Agustín Maretto](https://github.com/agustinmtto).
+Inspirado en la experiencia de trabajar con agentes de programación desde la terminal, como Claude Code, UTN FRC CODE es un proyecto intermedio de formación en CrewAI.
 
 Recibe consignas de Python en lenguaje natural, genera código, utiliza una herramienta de ejecución en Docker y entrega el resultado tanto en la terminal como en un archivo local. Es un proyecto personal de aprendizaje, no una herramienta oficial de la UTN ni de Anthropic.
 
@@ -73,7 +71,7 @@ La primera ejecución descarga las dependencias. Si Docker devuelve un error de 
 
 ## Ejemplo de consigna
 
-> Desarrollá un programa Python que simule 1.000 ventas de cinco productos, calcule los ingresos por producto, identifique el más vendido e imprima un reporte. Utilizá la biblioteca estándar, validá los resultados y ejecutá el código.
+> Desarrollá un programa Python que simule 100 ventas de cinco productos, calcule los ingresos por producto, identifique el más vendido e imprima un reporte. Utilizá la biblioteca estándar, validá los resultados y ejecutá el código.
 
 Presioná Enter en la pantalla de bienvenida, ingresá la consigna y esperá el resultado.
 
@@ -115,14 +113,6 @@ Los resultados, el entorno virtual y las credenciales se mantienen fuera del rep
 - [x] Interfaz de terminal y gestión de dependencias reproducible.
 - [ ] Equipo de agentes especializados en planificación, desarrollo y validación.
 - [ ] Evaluación de resultados y recuperación ante fallos.
-
-## Pruebas locales
-
-```powershell
-uv run --locked python -m unittest discover -s tests -v
-```
-
-Las pruebas de interfaz utilizan un agente simulado; no requieren una llamada a la API ni ejecutar código generado.
 
 ---
 
